@@ -1,2 +1,3 @@
-# hyper-project-planner-0zoc
-Automated issue comment bot repository
+# Hyper Project Planner 0Zoc
+
+Automated issue comment bot repository.
